@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=CMPiOSNativePickerDismissRepro
+PRODUCT_BUNDLE_IDENTIFIER=org.example.project.cpmiosnativepickerdismissrepo.CMPiOSNativePickerDismissRepro$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
